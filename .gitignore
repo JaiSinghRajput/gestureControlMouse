@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/*
+!dist/GestureMouse.exe
+wheels/
+*.egg-info
+models
+
+# Virtual environments
+.venv
